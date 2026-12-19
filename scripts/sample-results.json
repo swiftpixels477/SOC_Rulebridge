@@ -1,0 +1,35 @@
+{
+  "findings": [
+    {
+      "id": "F-001",
+      "title": "Open RDP exposed",
+      "severity": "high",
+      "host": "192.168.1.161",
+      "port": 3389,
+      "protocol": "tcp",
+      "cve": ["CVE-2019-0708"],
+      "description": "Remote Desktop is reachable and may be vulnerable to BlueKeep."
+    },
+    {
+      "id": "F-002",
+      "title": "SMB signing not required",
+      "severity": "medium",
+      "host": "192.168.1.20",
+      "port": 445,
+      "protocol": "tcp"
+    },
+    {
+      "id": "F-003",
+      "title": "ICMP timestamp reply enabled",
+      "severity": "low",
+      "host": "192.168.1.0/24",
+      "protocol": "icmp"
+    },
+    {
+      "id": "F-004",
+      "title": "Finding with a bad host (will be skipped)",
+      "severity": "info",
+      "host": "not-an-ip"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# Installed by docker/django/Dockerfile. Never pip install inside a running container.
+Django>=5.2,<5.3  # 5.2 is the current LTS series
+djangorestframework>=3.16
+psycopg[binary]>=3.2
+python-decouple>=3.8
+gunicorn>=23.0
+paramiko>=3.5  # SSH/SFTP to the SIEM (deploy and test)
+cryptography>=43  # encrypts the SIEM SSH password at rest
+pytest>=8.3
+pytest-django>=4.11

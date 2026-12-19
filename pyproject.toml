@@ -1,0 +1,15 @@
+[tool.black]
+line-length = 88
+extend-exclude = '/(migrations|settings|node_modules)/'
+
+[tool.isort]
+profile = "black"
+line_length = 88
+skip_glob = ["**/migrations/*", "**/settings/*", "frontend/node_modules/*"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "settings"
+pythonpath = ["backend"]
+python_files = ["test_*.py"]
+testpaths = ["backend"]
+addopts = "-ra -p no:cacheprovider"
